@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+firebase-admin
+pydantic
+python-dotenv
+google-cloud-firestore
+textblob==0.17.1
+vaderSentiment==3.3.2
+nltk==3.9.1
